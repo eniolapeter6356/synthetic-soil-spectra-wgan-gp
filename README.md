@@ -49,7 +49,7 @@ Step 8   Thesis-ready export of figures and tables
 
 ```bash
 # 1. Clone and install
-git clone https://github.com/petereniola/synthetic-soil-spectra-wgan-gp.git
+git clone https://github.com/eniolapeter6356/synthetic-soil-spectra-wgan-gp.git
 cd synthetic-soil-spectra-wgan-gp
 python -m venv venv
 source venv/bin/activate          # Windows: venv\Scripts\activate
