@@ -1,0 +1,88 @@
+# =============================================================================
+# CRITICAL: Never commit real data
+# =============================================================================
+# Real soil data, lab data, partner data must NEVER be pushed.
+# Only the synthetic sample CSV in data/sample/ is permitted.
+data/raw/
+data/preprocessed/
+data/processed/
+data/external/
+data/*.csv
+data/*.xlsx
+data/*.json
+data/*.pkl
+data/*.h5
+data/*.parquet
+# Allow the synthetic sample
+!data/sample/
+!data/sample/*.csv
+
+# Model checkpoints and weights (potentially trained on real data)
+models/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.pkl
+*.joblib
+*.onnx
+
+# Generated outputs (re-creatable from code)
+figures/
+outputs/
+results/
+logs/
+tensorboard/
+wandb/
+mlruns/
+
+# =============================================================================
+# Standard Python ignores
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Environment files (may contain secrets)
+.env
+.env.local
+.envrc
+
+# OS
+.DS_Store
